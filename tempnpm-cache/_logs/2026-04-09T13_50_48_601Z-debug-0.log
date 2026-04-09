@@ -1,0 +1,19 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\bwadi\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.3.0
+2 info using node@v20.17.0
+3 silly config load:file:C:\Users\bwadi\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:C:\Dev\eaglionpower-cypress-tests\.npmrc
+5 silly config load:file:C:\Users\bwadi\.npmrc
+6 silly config load:file:C:\Users\bwadi\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm exec cypress open
+8 verbose argv "exec" "--" "cypress" "open"
+9 verbose logfile logs-max:10 dir:C:\Dev\eaglionpower-cypress-tests\tempnpm-cache\_logs\2026-04-09T13_50_48_601Z-
+10 verbose logfile C:\Dev\eaglionpower-cypress-tests\tempnpm-cache\_logs\2026-04-09T13_50_48_601Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 verbose cwd C:\Dev\eaglionpower-cypress-tests
+14 verbose os Windows_NT 10.0.26200
+15 verbose node v20.17.0
+16 verbose npm  v11.3.0
+17 verbose exit 1
+18 verbose code 1
